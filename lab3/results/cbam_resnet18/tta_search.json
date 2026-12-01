@@ -1,0 +1,10 @@
+{
+  "exp": "cbam_resnet18",
+  "best_acc": 0.9478,
+  "scales": [
+    32
+  ],
+  "flip": true,
+  "shift": 0.0,
+  "n_views": 2
+}

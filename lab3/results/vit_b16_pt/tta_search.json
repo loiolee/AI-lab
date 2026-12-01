@@ -1,0 +1,10 @@
+{
+  "exp": "vit_b16_pt",
+  "best_acc": 0.9823,
+  "scales": [
+    224
+  ],
+  "flip": true,
+  "shift": 0.0,
+  "n_views": 2
+}

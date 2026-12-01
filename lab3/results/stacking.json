@@ -1,0 +1,28 @@
+{
+  "members": [
+    "vit_b16_long",
+    "vit_b16_pt",
+    "mobilenetv3_pt",
+    "resnet18_pt",
+    "resnet18_strong"
+  ],
+  "feat": "prob",
+  "tta": true,
+  "stacking_cv_acc": 0.9868,
+  "stacking_cv_std": 0.0031874754901018484,
+  "stacking_test_acc": 0.9855,
+  "equal_avg_test_acc": 0.9848,
+  "per_class_accuracy": {
+    "airplane": 0.992,
+    "automobile": 0.992,
+    "bird": 0.986,
+    "cat": 0.973,
+    "deer": 0.99,
+    "dog": 0.968,
+    "frog": 0.995,
+    "horse": 0.986,
+    "ship": 0.994,
+    "truck": 0.979
+  },
+  "macro_f1": 0.9855033857086122
+}

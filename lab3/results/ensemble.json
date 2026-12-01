@@ -1,0 +1,65 @@
+{
+  "members": {
+    "vit_b16_long": 0.984,
+    "mobilenetv3_pt": 0.9718,
+    "resnet18_pt": 0.9647,
+    "resnet18_strong": 0.9602
+  },
+  "temperatures": {
+    "vit_b16_long": 1.0,
+    "mobilenetv3_pt": 1.0,
+    "resnet18_pt": 1.0,
+    "resnet18_strong": 1.0
+  },
+  "strategies": {
+    "equal": {
+      "acc": 0.9822,
+      "members": [
+        "vit_b16_long",
+        "mobilenetv3_pt",
+        "resnet18_pt",
+        "resnet18_strong"
+      ]
+    },
+    "val_weighted": {
+      "acc": 0.9825,
+      "weights": [
+        0.2580405477125571,
+        0.251353359515975,
+        0.24604606729646536,
+        0.24456002547500266
+      ],
+      "members": [
+        "vit_b16_long",
+        "mobilenetv3_pt",
+        "resnet18_pt",
+        "resnet18_strong"
+      ]
+    },
+    "greedy": {
+      "acc": 0.985,
+      "val_acc": 0.9874,
+      "members": [
+        "vit_b16_long",
+        "mobilenetv3_pt"
+      ]
+    }
+  },
+  "best_strategy": "greedy",
+  "has_val": true,
+  "mode": "prob",
+  "tta": true,
+  "per_class_accuracy": {
+    "airplane": 0.989,
+    "automobile": 0.991,
+    "bird": 0.984,
+    "cat": 0.968,
+    "deer": 0.993,
+    "dog": 0.97,
+    "frog": 0.995,
+    "horse": 0.988,
+    "ship": 0.993,
+    "truck": 0.979
+  },
+  "macro_f1": 0.9849966030582473
+}

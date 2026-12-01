@@ -1,0 +1,10 @@
+{
+  "exp": "resnet18_strong",
+  "best_acc": 0.9602,
+  "scales": [
+    32
+  ],
+  "flip": true,
+  "shift": 0.0,
+  "n_views": 2
+}

@@ -1,0 +1,10 @@
+{
+  "exp": "simple_cnn",
+  "best_acc": 0.9124,
+  "scales": [
+    32
+  ],
+  "flip": true,
+  "shift": 0.0625,
+  "n_views": 10
+}

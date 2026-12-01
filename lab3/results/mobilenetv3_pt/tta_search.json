@@ -1,0 +1,10 @@
+{
+  "exp": "mobilenetv3_pt",
+  "best_acc": 0.9717,
+  "scales": [
+    224
+  ],
+  "flip": true,
+  "shift": 0.0,
+  "n_views": 2
+}
